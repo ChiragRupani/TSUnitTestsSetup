@@ -14,11 +14,13 @@
   },
   "devDependencies": {
     "@types/jasmine": "^7.0.0",
-    "jasmine": "^7.0.0",
+    "jasmine": "^7.1.0",
     "nyc": "^18.0.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "overrides": {
-    "js-yaml": "^5.1.0"
+    "glob": "^14.0.5",
+    "js-yaml": "^5.1.0",
+    "minimatch": "^11.0.7"
   }
 }

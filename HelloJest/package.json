@@ -11,14 +11,15 @@
     "coverage": "jest --coverage"
   },
   "devDependencies": {
-    "@swc/core": "^1.16.30",
+    "@swc/core": "^1.16.32",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30.0.0",
     "jest": "^30.5.2",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "overrides": {
+    "glob": "^14.0.5",
     "js-yaml": "^5.1.0",
-    "minimatch": "^11.0.4"
+    "minimatch": "^11.0.7"
   }
 }
